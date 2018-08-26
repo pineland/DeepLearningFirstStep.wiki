@@ -7,16 +7,16 @@ Y = [1, 2, 3]
 
 W = tf.placeholder(tf.float32)
 
-## Our hypothesis for linear model X * W
+### Our hypothesis for linear model X * W
 hypothesis = X * W
 
-## cost/loss function
+### cost/loss function
 cost = tf.reduce_mean(tf.square(hypothesis - Y))
 
-## Launch the graph in a session.
+### Launch the graph in a session.
 sess = tf.Session()
 
-## Variables for plotting cost function
+### Variables for plotting cost function
 W_history = []
 cost_history = []
 
