@@ -26,9 +26,7 @@ for i in range(-30, 50):
     W_history.append(curr_W)
     cost_history.append(curr_cost)
 
-## S
-***
-how the cost function
+## Show the cost function
 plt.plot(W_history, cost_history)
 plt.show()
 
