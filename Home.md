@@ -21,7 +21,7 @@ W_history = []
 cost_history = []  
 
 for i in range(-30, 50):
-    ``curr_W = i * 0.1  
+    curr_W = i * 0.1  
     curr_cost = sess.run(cost, feed_dict={W: curr_W})  
     W_history.append(curr_W)  
     cost_history.append(curr_cost)  
